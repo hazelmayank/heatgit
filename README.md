@@ -1,6 +1,6 @@
 # heatgit
 
-<img width="1322" height="714" alt="Screenshot From 2026-05-08 23-54-58" src="https://github.com/user-attachments/assets/2b7ef88c-b3a0-4c45-93bd-db76182aafd8" />
+
 
 ---
 
