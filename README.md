@@ -4,7 +4,10 @@
 
 ---
 
+
 `heatgit` is a local Git contribution CLI that scans repositories on your machine and renders a terminal heatmap.
+
+<img width="920" height="496" alt="image" src="https://github.com/user-attachments/assets/9e5de976-5576-49ea-b9f5-029e1a3954c8" />
 
 Built with Bubble Tea v2: model composition across three phases (`ScanModel -> StatsModel -> DashboardModel`), async `tea.Cmd` fan-out for concurrent per-repo commit counting, and streaming `repoStreamMsg` for live repo discovery.
 
